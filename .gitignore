@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+thirdparty/eigen/
+thirdparty/diff-surfel-rasterization/third_party/
+dist/
+*.so
+.hydra/
+
+/data/
+/outputs/
+/pretrained/*
+!/pretrained/.gitkeep

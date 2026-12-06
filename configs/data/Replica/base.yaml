@@ -1,0 +1,16 @@
+dataset: replica
+input_folder: data/Replica/room0
+output_folder: outputs/Replica/room0
+png_depth_scale: 6553.5
+
+cam:
+  H: 680
+  W: 1200
+  H_out: 360
+  W_out: 640
+  H_edge: 0
+  W_edge: 0
+  fx: 600.0
+  fy: 600.0
+  cx: 599.5
+  cy: 339.5

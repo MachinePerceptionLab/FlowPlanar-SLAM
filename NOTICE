@@ -1,0 +1,11 @@
+FlowPlanar-SLAM
+Copyright 2026 Pengchong Hu, Zhizhong Han
+
+This project is licensed under the Apache License, Version 2.0 (see LICENSE), with the following exceptions:
+
+- src/lib/droid.cpp and src/lib/droid_kernels.cu are derived from DroidCalib
+  (https://github.com/boschresearch/DroidCalib) and remain licensed under the GNU Affero General Public License,
+  Version 3 (see licenses/AGPL-3.0.txt and the file headers).
+- thirdparty/ and src/mapping/gaussian_model.py contain code from other projects under their own licenses.
+
+See 3rd-party-licenses.txt for the full list.

@@ -1,0 +1,4 @@
+defaults:
+  - /tracking/base@_here_
+
+buffer: 512  # scene0000 has more than 256 key frames

@@ -1,0 +1,17 @@
+# The intrinsics are read from calib.txt of each sequence
+dataset: kitti
+input_folder: data/KITTI/03
+output_folder: outputs/KITTI/03
+frame_limit: -1
+
+cam:
+  H: 370
+  W: 1226
+  H_out: 200
+  W_out: 640
+  H_edge: 0
+  W_edge: 0
+  fx: 718.856
+  fy: 718.856
+  cx: 607.1928
+  cy: 185.2157

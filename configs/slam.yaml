@@ -1,0 +1,23 @@
+defaults:
+  - _self_
+  - tracking: base
+  - mapping: replica
+  - data: Replica/base
+
+hydra:
+  run:
+    dir: outputs/
+  job:
+    chdir: False
+    name: run
+
+device: "cuda:0"
+stride: 1
+sleep_delay: 0.45  # short pause before each global bundle adjustment
+backend_every: 8  # run the global bundle adjustment every k frontend updates
+max_ram_usage: 0.8  # pause the global bundle adjustment above this GPU memory usage
+evaluate: True
+
+# GPUs of the mapping processes, e.g. [1, 2, 3]: the mapping frames are distributed over them.
+# null: a single mapping process on `device`.
+mapping_devices: null

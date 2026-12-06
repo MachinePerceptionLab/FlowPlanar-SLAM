@@ -1,0 +1,29 @@
+pretrained: ./pretrained/droid.pth
+buffer: 256  # maximum number of key frames
+beta: 0.7  # weight of rotation vs. translation in the frame distance
+warmup: 8  # key frames before the first local bundle adjustment
+
+motion_filter:
+  thresh: 4.0  # add a key frame if the mean flow to the last key frame is larger
+
+frontend:
+  steps1: 4
+  steps2: 2
+  iters: 4
+  max_age: 20  # remove edges after this many updates
+  keyframe_thresh: 4.0  # remove a key frame if the mean flow to its neighbor is smaller
+  thresh: 15.0  # add edges between frames within this distance
+  window: 25  # local bundle adjustment window
+  max_factors: 150  # maximum number of edges in the local bundle adjustment
+  radius: 5  # always connect frames within this temporal radius
+  nms: 1
+  release_cache: True  # free GPU cache after each update (less memory, slower)
+
+backend:
+  warmup: 15
+  do_refinement: True  # global bundle adjustment over all key frames after tracking
+  window: 150  # number of latest key frames in the global bundle adjustment
+  thresh: 50.0
+  max_factor_mult: 12
+  radius: 2
+  nms: 2

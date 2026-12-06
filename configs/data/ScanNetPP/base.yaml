@@ -1,0 +1,18 @@
+dataset: scannetpp
+input_folder: data/ScanNetPP/data/2e74812d00
+output_folder: outputs/ScanNetPP/2e74812d00
+png_depth_scale: 1000.0
+use_train_split: True
+frame_limit: 250  # first 250 images of the DSLR train split
+
+cam:
+  H: 584
+  W: 876
+  H_out: 240
+  W_out: 320
+  H_edge: 0
+  W_edge: 0
+  fx: 312.0984049779051
+  fy: 312.4823067146056
+  cx: 438.0
+  cy: 292.0

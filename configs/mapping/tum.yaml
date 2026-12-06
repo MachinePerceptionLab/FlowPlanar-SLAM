@@ -1,0 +1,17 @@
+map_every: 5  # map every 5th frame
+iterations: 100  # optimization iterations per mapping frame
+current_view_frac: 0.4  # fraction of the iterations on the current view, the rest on its neighbors
+num_neighbors: 2  # N(V_i) = {V_(i-1), V_(i-2)}
+scaling_lr: 0.005
+inpainted_depth_weight: 0.2  # depth loss weight on pixels without a filtered depth (inpainted depth)
+
+# Multi-view consistency filter of the estimated depth maps
+filter:
+  multiview: True
+  mv_count_th: 2  # a pixel needs consistent depths in at least this many views
+  bin_th: 0.1  # distance threshold for consistency, depends on the scene scale
+  radius: 2
+  uncertainty: False
+  conf_th: 0.1
+  min_disp_th: 0.001  # relative to the mean disparity of a frame
+  hard_disp_th: 0.001  # absolute, i.e. reject depth > 1000

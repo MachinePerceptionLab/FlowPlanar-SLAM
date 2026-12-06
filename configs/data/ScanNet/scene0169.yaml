@@ -1,0 +1,12 @@
+defaults:
+  - /data/ScanNet/base@_here_
+
+input_folder: data/ScanNet/scans/scene0169_00
+output_folder: outputs/ScanNet/scene0169_00
+
+# intrinsic/intrinsic_depth.txt of this scene
+cam:
+  fx: 574.540771
+  fy: 577.583740
+  cx: 322.522827
+  cy: 238.558853
