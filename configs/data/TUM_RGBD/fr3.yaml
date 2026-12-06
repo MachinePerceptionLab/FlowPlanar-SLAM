@@ -1,0 +1,8 @@
+defaults:
+  - /data/TUM_RGBD/base@_here_
+
+cam:
+  fx: 535.4
+  fy: 539.2
+  cx: 320.1
+  cy: 247.6

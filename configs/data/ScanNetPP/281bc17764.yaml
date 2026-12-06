@@ -1,0 +1,9 @@
+defaults:
+  - /data/ScanNetPP/base@_here_
+
+input_folder: data/ScanNetPP/data/281bc17764
+output_folder: outputs/ScanNetPP/281bc17764
+
+cam:
+  fx: 312.79197434640764
+  fy: 313.48022477591036

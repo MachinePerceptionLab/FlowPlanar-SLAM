@@ -1,0 +1,15 @@
+This repository contains code from the following projects, which remain under their own licenses:
+
+- DROID-SLAM (https://github.com/princeton-vl/DROID-SLAM), BSD 3-Clause License:
+  network, factor graph and tracking code in src/ and the CUDA kernels in src/lib/.
+- DROID-Splat (https://github.com/ChenHoy/DROID-Splat), Apache-2.0 License:
+  tracking pipeline in src/ (frontend, backend, depth video, datasets).
+- DroidCalib (https://github.com/boschresearch/DroidCalib), AGPL-3.0 License:
+  src/lib/droid.cpp and src/lib/droid_kernels.cu (see the file headers).
+- lietorch (https://github.com/princeton-vl/lietorch), BSD 3-Clause License: thirdparty/lietorch.
+- Eigen (https://eigen.tuxfamily.org), MPL-2.0 License: thirdparty/eigen.
+- 3D Gaussian Splatting (https://github.com/graphdeco-inria/gaussian-splatting), Gaussian-Splatting License
+  (non-commercial research and evaluation use only): src/mapping/gaussian_model.py (see src/mapping/LICENSE.md).
+- 2D Gaussian Splatting (https://github.com/hbb1/2d-gaussian-splatting) and its rasterizer
+  diff-surfel-rasterization, Gaussian-Splatting License: thirdparty/diff-surfel-rasterization (with a modified
+  low-pass filter in cuda_rasterizer/auxiliary.h).

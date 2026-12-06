@@ -1,0 +1,16 @@
+dataset: tumrgbd
+input_folder: data/TUM_RGBD/rgbd_dataset_freiburg1_desk
+output_folder: outputs/TUM_RGBD/rgbd_dataset_freiburg1_desk
+png_depth_scale: 5000.0
+
+cam:
+  H: 480
+  W: 640
+  H_out: 320
+  W_out: 432
+  H_edge: 8
+  W_edge: 8
+  fx: 525.0
+  fy: 525.0
+  cx: 319.5
+  cy: 239.5

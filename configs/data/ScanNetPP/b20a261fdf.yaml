@@ -1,0 +1,9 @@
+defaults:
+  - /data/ScanNetPP/base@_here_
+
+input_folder: data/ScanNetPP/data/b20a261fdf
+output_folder: outputs/ScanNetPP/b20a261fdf
+
+cam:
+  fx: 312.7099188244687
+  fy: 313.5121746848229
